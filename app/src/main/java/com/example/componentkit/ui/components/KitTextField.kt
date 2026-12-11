@@ -46,7 +46,7 @@ private fun KitTextFieldPreview() {
                 verticalArrangement = Arrangement.spacedBy(12.dp),
                 modifier = Modifier.padding(16.dp)
             ) {
-                KitTextField(value = "Maria", onValueChange = {}, label = "Your name")
+                KitTextField(value = "Chyna", onValueChange = {}, label = "Your name")
                 KitTextField(
                     value = "",
                     onValueChange = {},
